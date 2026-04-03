@@ -1,0 +1,9 @@
+{
+  "name": "bishop-movie",
+  "version": "1.0.0",
+  "description": "Movie streaming platform",
+  "main": "api/index.js",
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
